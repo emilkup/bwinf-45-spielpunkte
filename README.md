@@ -1,32 +1,37 @@
-<a href="https://bwinf.de/bundeswettbewerb/45/"><img align="right" width="100" height="100" src="https://bwinf.de/fileadmin/user_upload/BWINF/BWINF_Logo_2026.png" alt="Bundesweite Informatikwettbewerbe"></a>
+<h1 align="center"><img src="https://bwinf.de/fileadmin/wettbewerbe/bundeswettbewerb/Bundeswettbewerb_Internet_KeyVisual_Gelb.png" width="38" align="absmiddle" alt="">Spielpunkte</h1>
 
-# 45. BWINF – Spielpunkte
+<p align="center"><strong>45. BWINF</strong> &nbsp;·&nbsp; 1. Runde &nbsp;·&nbsp; Aufgabe 3</p>
 
-Unsere Lösung zu [Aufgabe 3](https://bwinf.de/fileadmin/wettbewerbe/bundeswettbewerb/45/1_Runde/Aufgaben451.pdf) aus der ersten Runde des [45. Bundeswettbewerbs Informatik](https://bwinf.de/bundeswettbewerb/45/).
-
-[**Doku lesen**](Doku.pdf) · 7 Seiten mit Lösungsidee, Beispielen und Quellcode
+<p align="center">
+  <strong><a href="Doku.pdf">Doku (PDF)</a></strong> &nbsp;·&nbsp;
+  <a href="https://bwinf.de/fileadmin/wettbewerbe/bundeswettbewerb/45/1_Runde/Aufgaben451.pdf">Aufgabenblatt</a> &nbsp;·&nbsp;
+  <a href="src/Spielpunkte.java">Quellcode</a>
+</p>
 
 <details>
-<summary>Auszug aus der ersten Seite</summary>
+<summary align="center">Auszug aus der Doku</summary>
 
-[![An einem Spiel mit drei Runden zeigt die Tabelle, wann die zweite Runde den Ausgang ändern kann.](doku/Vorschau.png)](Doku.pdf)
+[![Ausschnitt aus der ersten Seite mit Lösungsidee und Beispiel](doku/Vorschau.png)](Doku.pdf)
 
 </details>
 
-## Wann ist eine Runde egal?
+## Zählt die zweite Runde?
 
-In unserem [Beispiel](beispiele/wechsel.txt) gibt es der Reihe nach **3, 2 und 6 Punkte**. Zum Sieg braucht man **7**.
+Im [Beispiel](beispiele/wechsel.txt) gibt es **3, 2 und 6 Punkte** zu gewinnen. Ziel sind **7 Punkte**.
 
-Wer die erste Runde gewinnt, hat vor der letzten entweder 3 oder 5 Punkte. In beiden Fällen entscheidet allein die letzte Runde. Wer die erste verliert, muss dagegen beide übrigen Runden gewinnen.
+- Wer Runde 1 **gewinnt**, hat vor dem Finale 3 oder 5 Punkte. In beiden Fällen entscheidet allein das Finale.
+- Wer Runde 1 **verliert**, muss beide übrigen Runden gewinnen.
 
-So lässt sich das Beispiel ab JDK 17 ausprobieren:
+Unser Programm findet solche Spielverläufe und prüft, ob es Runden gibt, die immer unwichtig sind.
+
+## Ausprobieren
+
+Im Projektordner mit JDK 17 oder neuer ausführen:
 
 ```sh
 java src/Spielpunkte.java beispiele/wechsel.txt
 ```
 
-Die Doku zeigt den Stand der Abgabe. [Hier steht, was sich seitdem geändert hat](doku/Hinweise.md#änderungen-zur-abgabe).
+[Beispiele und Tests](doku/Hinweise.md) · [Änderungen](doku/Hinweise.md#änderungen-zur-abgabe) · [Lizenz](LICENSE)
 
-[Quellcode](src/Spielpunkte.java) · [Beispiele und Tests](doku/Hinweise.md) · [MIT-Lizenz für den Code](LICENSE)
-
-<sub>Logo · [Bundesweite Informatikwettbewerbe](https://bwinf.de/ueber-uns/bwinf/downloads/)</sub>
+<sub>[45. Bundeswettbewerb Informatik](https://bwinf.de/bundeswettbewerb/45/) &nbsp;·&nbsp; Logo &nbsp; [Bundesweite Informatikwettbewerbe](https://bwinf.de/bundeswettbewerb/downloads/)</sub>
