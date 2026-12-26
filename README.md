@@ -1,15 +1,28 @@
 # Spielpunkte
 
-[45. Bundeswettbewerb Informatik](https://bwinf.de/bundeswettbewerb/45/) · 1. Runde · [Aufgabe 3](https://bwinf.de/fileadmin/wettbewerbe/bundeswettbewerb/45/1_Runde/Aufgaben451.pdf)
+Unsere Lösung zu [Aufgabe 3](https://bwinf.de/fileadmin/wettbewerbe/bundeswettbewerb/45/1_Runde/Aufgaben451.pdf) aus der ersten Runde des [45. Bundeswettbewerbs Informatik](https://bwinf.de/bundeswettbewerb/45/).
 
-**[Doku lesen (PDF, 7 Seiten)](Doku.pdf)** · [Java-Code](src/Spielpunkte.java) · [Beispiele und Tests](doku/Hinweise.md)
+[**Doku lesen**](Doku.pdf) · 7 Seiten mit Lösungsidee, Beispielen und Quellcode
 
-[![Auszug aus der Doku. Die Tabelle zeigt, wann Runde 2 den Spielausgang ändern kann.](doku/Vorschau.png)](Doku.pdf)
+<details>
+<summary>Auszug aus der ersten Seite</summary>
 
-Die Doku zeigt unsere Wettbewerbsabgabe. Die überarbeitete Lösung lässt sich ab JDK 17 direkt starten.
+[![An einem Spiel mit drei Runden zeigt die Tabelle, wann die zweite Runde den Ausgang ändern kann.](doku/Vorschau.png)](Doku.pdf)
+
+</details>
+
+## Wann ist eine Runde egal?
+
+In unserem [Beispiel](beispiele/wechsel.txt) gibt es der Reihe nach **3, 2 und 6 Punkte**. Zum Sieg braucht man **7**.
+
+Wer die erste Runde gewinnt, hat vor der letzten entweder 3 oder 5 Punkte. In beiden Fällen entscheidet allein die letzte Runde. Wer die erste verliert, muss dagegen beide übrigen Runden gewinnen.
+
+So lässt sich das Beispiel ab JDK 17 ausprobieren:
 
 ```sh
 java src/Spielpunkte.java beispiele/wechsel.txt
 ```
 
-[Änderungen zur Abgabe](doku/Hinweise.md#änderungen-zur-abgabe) · [MIT-Lizenz für den Code](LICENSE)
+Die Doku zeigt den Stand der Abgabe. [Hier steht, was sich seitdem geändert hat](doku/Hinweise.md#änderungen-zur-abgabe).
+
+[Quellcode](src/Spielpunkte.java) · [Beispiele und Tests](doku/Hinweise.md) · [MIT-Lizenz für den Code](LICENSE)

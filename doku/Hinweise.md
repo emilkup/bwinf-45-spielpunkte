@@ -88,8 +88,8 @@ Ausgabe. Zwei nachgestellte Unterschiede:
 
 ## Herkunft und Mitwirkung
 
-Die Lösung entstand im Team. Die Mitwirkenden stehen in der [Doku](../Doku.pdf)
-mit ihren Vornamen. Laut Abgabedokumentation half GPT-6.1-sol beim Laufzeitprototyp
+Die Lösung entstand im Team. Die Mitwirkenden stehen in der [Doku](../Doku.pdf).
+Laut Abgabedokumentation half GPT-6.1-sol beim Laufzeitprototyp
 und Claude bei Fehlersuche, Überarbeitung, Verlaufsausgabe und Dokumentation.
 Bei der Vorbereitung für GitHub unterstützte Codex bei Einlesen, Zahlenbereich,
 Tests und Texten. Diese Fassung ist keine offizielle BWINF-Lösung.
@@ -97,11 +97,12 @@ Tests und Texten. Diese Fassung ist keine offizielle BWINF-Lösung.
 Die [MIT-Lizenz](../LICENSE) gilt für unseren Java-Code, die Skripte, Tests
 und selbst erstellten Beispieldateien. Die Wettbewerbsdokumentation, ihre
 Vorschau, die Begleittexte und BWINF-Material sind davon ausgenommen.
-In der Doku wurden die Nachnamen, der Teamname und die Team-ID geschwärzt.
+In der Doku sind zwei Nachnamen, der Teamname und die Team-ID geschwärzt.
 
 [Offizielles Material](https://bwinf.de/bundeswettbewerb/45/#c6579) · [Lösungshinweise (PDF)](https://bwinf.de/fileadmin/wettbewerbe/bundeswettbewerb/45/1_Runde/Loesungshinweise451.pdf)
 
-[Hinweis zu den Aufgaben](https://bwinf.de/ueber-uns/bwinf/downloads/)  
+[Hinweis zu den Aufgaben](https://bwinf.de/ueber-uns/bwinf/downloads/)
+
 Copyright BWINF - GI e.V. Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de).
 
 [Zurück zur Übersicht](../README.md)
