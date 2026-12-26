@@ -1,37 +1,37 @@
 <h1 align="center"><img src="https://bwinf.de/fileadmin/wettbewerbe/bundeswettbewerb/Bundeswettbewerb_Internet_KeyVisual_Gelb.png" width="38" align="absmiddle" alt="">Spielpunkte</h1>
 
-<p align="center"><strong>45. BWINF</strong> &nbsp;·&nbsp; 1. Runde &nbsp;·&nbsp; Aufgabe 3 &nbsp;·&nbsp; <strong>5/5 Punkte</strong></p>
+<p align="center"><strong>45th BWINF</strong> &nbsp;·&nbsp; Round 1 &nbsp;·&nbsp; Task 3 &nbsp;·&nbsp; <strong>5/5 points</strong></p>
 
 <p align="center">
-  <strong><a href="Doku.pdf">Doku (PDF)</a></strong> &nbsp;·&nbsp;
-  <a href="https://bwinf.de/fileadmin/wettbewerbe/bundeswettbewerb/45/1_Runde/Aufgaben451.pdf">Aufgabenblatt</a> &nbsp;·&nbsp;
-  <a href="src/Spielpunkte.java">Quellcode</a>
+  <strong><a href="Doku.pdf">Solution write-up (PDF, German)</a></strong> &nbsp;·&nbsp;
+  <a href="https://bwinf.de/fileadmin/wettbewerbe/bundeswettbewerb/45/1_Runde/Aufgaben451.pdf">Problem statement (German)</a> &nbsp;·&nbsp;
+  <a href="src/Spielpunkte.java">Source code</a>
 </p>
 
 <details>
-<summary align="center">Auszug aus der Doku</summary>
+<summary align="center">Preview of the write-up</summary>
 
-[![Ausschnitt aus der ersten Seite mit Lösungsidee und Beispiel](doku/Vorschau.png)](Doku.pdf)
+[![Excerpt from the first page showing the solution approach and an example](doku/Vorschau.png)](Doku.pdf)
 
 </details>
 
-## Zählt die zweite Runde?
+## Does the second round matter?
 
-Im [Beispiel](beispiele/wechsel.txt) gibt es **3, 2 und 6 Punkte** zu gewinnen. Ziel sind **7 Punkte**.
+In [this example](beispiele/wechsel.txt), the three rounds are worth **3, 2 and 6 points**. A player needs **7 points** to win the game.
 
-- Wer Runde 1 **gewinnt**, hat vor dem Finale 3 oder 5 Punkte. In beiden Fällen entscheidet allein das Finale.
-- Wer Runde 1 **verliert**, muss beide übrigen Runden gewinnen.
+- After **winning the first round**, the player enters the final round with either 3 or 5 points. Either way, the final round alone decides the game.
+- After **losing the first round**, the player must win both remaining rounds to reach the target.
 
-Unser Programm findet solche Spielverläufe und prüft, ob es Runden gibt, die immer unwichtig sind.
+Our program finds situations where winning or losing a round makes no difference to the outcome. It also identifies rounds that never matter, regardless of how the game unfolds.
 
-## Ausprobieren
+## Running the example
 
-Im Projektordner mit JDK 17 oder neuer ausführen:
+The command below runs from the project root and requires JDK 17 or later.
 
 ```sh
 java src/Spielpunkte.java beispiele/wechsel.txt
 ```
 
-[Beispiele und Tests](doku/Hinweise.md) · [Änderungen](doku/Hinweise.md#änderungen-zur-abgabe) · [Lizenz](LICENSE)
+[Examples and tests (German)](doku/Hinweise.md) · [Changes since submission (German)](doku/Hinweise.md#änderungen-zur-abgabe) · [MIT License](LICENSE)
 
-<sub>[45. Bundeswettbewerb Informatik](https://bwinf.de/bundeswettbewerb/45/) &nbsp;·&nbsp; Logo &nbsp; [Bundesweite Informatikwettbewerbe](https://bwinf.de/bundeswettbewerb/downloads/)</sub>
+<sub>[Bundeswettbewerb Informatik](https://bwinf.de/bundeswettbewerb/45/) &nbsp;·&nbsp; Logo by [Bundesweite Informatikwettbewerbe](https://bwinf.de/bundeswettbewerb/downloads/)</sub>
