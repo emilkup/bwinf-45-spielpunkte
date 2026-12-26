@@ -1,6 +1,6 @@
 <h1 align="center"><img src="https://bwinf.de/fileadmin/wettbewerbe/bundeswettbewerb/Bundeswettbewerb_Internet_KeyVisual_Gelb.png" width="38" align="absmiddle" alt="">Spielpunkte</h1>
 
-<p align="center"><strong>45. BWINF</strong> &nbsp;·&nbsp; 1. Runde &nbsp;·&nbsp; Aufgabe 3</p>
+<p align="center"><strong>45. BWINF</strong> &nbsp;·&nbsp; 1. Runde &nbsp;·&nbsp; Aufgabe 3 &nbsp;·&nbsp; <strong>5/5 Punkte</strong></p>
 
 <p align="center">
   <strong><a href="Doku.pdf">Doku (PDF)</a></strong> &nbsp;·&nbsp;
