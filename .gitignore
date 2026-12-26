@@ -1,0 +1,12 @@
+/build/
+*.class
+*.jar
+*.zip
+*.pdf
+*.iml
+.idea/
+.vscode/
+.DS_Store
+
+# Geschwärzte Wettbewerbsdokumentation
+!/Doku.pdf

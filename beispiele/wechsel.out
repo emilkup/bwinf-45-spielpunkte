@@ -1,0 +1,7 @@
+Runden: 3, Punkteziel: 7
+Runde 2 ist unwichtig bei folgendem Spielverlauf:
+Runde 1: gewonnen (Stand 3)
+Runde 2: verloren (Stand 3) <- unwichtig
+Runde 3: gewonnen (Stand 9)
+Spiel gewonnen. Mit Sieg in Runde 2 wäre es genauso ausgegangen.
+Immer unwichtige Runden: keine

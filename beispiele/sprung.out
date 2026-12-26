@@ -1,0 +1,12 @@
+Runden: 3, Punkteziel: 5
+Runde 1 ist unwichtig bei folgendem Spielverlauf:
+Runde 1: verloren (Stand 0) <- unwichtig
+Runde 2: gewonnen (Stand 1)
+Runde 3: gewonnen (Stand 7)
+Spiel gewonnen. Mit Sieg in Runde 1 wäre es genauso ausgegangen.
+Runde 2 ist unwichtig bei folgendem Spielverlauf:
+Runde 1: verloren (Stand 0)
+Runde 2: verloren (Stand 0) <- unwichtig
+Runde 3: gewonnen (Stand 6)
+Spiel gewonnen. Mit Sieg in Runde 2 wäre es genauso ausgegangen.
+Immer unwichtige Runden: [1, 2]
