@@ -1,4 +1,6 @@
-# Spielpunkte
+<a href="https://bwinf.de/bundeswettbewerb/45/"><img align="right" width="100" height="100" src="https://bwinf.de/fileadmin/user_upload/BWINF/BWINF_Logo_2026.png" alt="Bundesweite Informatikwettbewerbe"></a>
+
+# 45. BWINF – Spielpunkte
 
 Unsere Lösung zu [Aufgabe 3](https://bwinf.de/fileadmin/wettbewerbe/bundeswettbewerb/45/1_Runde/Aufgaben451.pdf) aus der ersten Runde des [45. Bundeswettbewerbs Informatik](https://bwinf.de/bundeswettbewerb/45/).
 
@@ -26,3 +28,5 @@ java src/Spielpunkte.java beispiele/wechsel.txt
 Die Doku zeigt den Stand der Abgabe. [Hier steht, was sich seitdem geändert hat](doku/Hinweise.md#änderungen-zur-abgabe).
 
 [Quellcode](src/Spielpunkte.java) · [Beispiele und Tests](doku/Hinweise.md) · [MIT-Lizenz für den Code](LICENSE)
+
+<sub>Logo · [Bundesweite Informatikwettbewerbe](https://bwinf.de/ueber-uns/bwinf/downloads/)</sub>
